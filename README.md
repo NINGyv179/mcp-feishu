@@ -2,6 +2,10 @@
 
 MCP-FEISHU is a microservice control plane (MCP) server designed specifically for Windsurf IDE integration. It fetches API information from Feishu OpenAPI and provides it to the IDE's MCP client, enabling seamless API integration and management within your development environment.
 
+<a href="https://glama.ai/mcp/servers/@NINGyv179/mcp-feishu">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@NINGyv179/mcp-feishu/badge" alt="MCP-FEISHU MCP server" />
+</a>
+
 ## Features
 
 - Connects to Feishu OpenAPI to retrieve API specifications
